@@ -1,4 +1,9 @@
-# Prism · Molecular identification from tandem mass spectra
+<h1 id="prism--molecular-identification-from-tandem-mass-spectra">
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/prism-banner-mobile.svg">
+    <img src="docs/prism-banner.svg" width="100%" alt="Prism · Molecular identification from tandem mass spectra">
+  </picture>
+</h1>
 
 [Submission notebook](submission/casmi26-prism-dec14.ipynb) · [Research report](research/README.md) · [Score history](research/evidence/submissions.csv) · [Enveda CASMI 2026 on Kaggle](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)
 
