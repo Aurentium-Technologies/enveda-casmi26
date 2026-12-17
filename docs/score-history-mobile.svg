@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="384" height="522" viewBox="0 0 384 522" role="img" aria-labelledby="title desc">
+  <title id="title">Public and private MRR@25 across all 41 scored CASMI 2026 submissions</title>
+  <desc id="desc">Entries appear in submission order. From the baseline to Prism v1 at entry 39,
+    public MRR@25 rose from 0.156 to 0.536 and private MRR@25 rose from 0.168 to 0.381.
+    Ions Plus and Tandem, the two selected entries, each scored 0.371 privately.
+    The two Cascade entries after Prism both scored 0.533 publicly and 0.378 privately.</desc>
+  <!-- Data from research/evidence/submissions.csv in ascending submitted_utc order, excluding the unscored control. -->
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #152e43; font-variant-numeric: tabular-nums }
+    .paper { fill: #fff; stroke: #cfdee5 }
+    .band { fill: #eef7f7 }
+    .guide { fill: none; stroke: #d7e3e9 }
+    .axis { fill: none; stroke: #a2b7c4 }
+    .lead { fill: none; stroke: #829bab; stroke-width: 1.35; stroke-linejoin: round }
+    .focus { fill: #e7f1f4 }
+    .title { font-size: 20px; font-weight: 700; letter-spacing: -.45px }
+    .subtitle { font-size: 14px; fill: #425d70 }
+    .tick { font-size: 13.5px; fill: #435f73 }
+    .col { font-size: 13.5px; font-weight: 600; fill: #435f73 }
+    .label { font-size: 13.5px; font-weight: 600 }
+    .value { font-size: 15px }
+    .bold { font-weight: 700 }
+    .public { color: #077773 }
+    .private { color: #5d50bc }
+    .ink { fill: currentColor }
+    .track { fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linejoin: round }
+    .open { fill: #fff; stroke: currentColor; stroke-width: 1.5 }
+    .solid { fill: currentColor; stroke: #fff; stroke-width: 0.7 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #edf5fa }
+      .paper { fill: #101c28; stroke: #354b5e }
+      .band { fill: #112d36 }
+      .guide { stroke: #304455 }
+      .axis { stroke: #627c90 }
+      .lead { stroke: #89a5b9 }
+      .focus { fill: #223c4b }
+      .subtitle, .tick, .col { fill: #bfd3e0 }
+      .public { color: #5ddacf }
+      .private { color: #b6adff }
+      .open { fill: #101c28 }
+      .solid { stroke: #101c28 }
+    }
+  </style>
+  <defs>
+    <g id="public-point" class="public"><circle class="open" r="1.95"/></g>
+    <marker id="public" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="7" refY="7" orient="0">
+      <use xlink:href="#public-point" x="7" y="7"/>
+    </marker>
+    <g id="private-point" class="private"><path class="solid" d="M0 -2.85 2.85 0 0 2.85 -2.85 0Z"/></g>
+    <marker id="private" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="7" refY="7" orient="0">
+      <use xlink:href="#private-point" x="7" y="7"/>
+    </marker>
+  </defs>
+  <rect class="paper" x="1" y="1" width="382" height="520" rx="15"/>
+  <path class="band" d="M2 147V17Q2 2 17 2H367Q382 2 382 17V147Z"/>
+  <path class="guide" d="M2 147H382"/>
+  <text class="title" x="17" y="31">MRR@25 by submission</text>
+  <text class="subtitle" x="17" y="53">41 scored entries · 1–14 Dec 2026 (UTC)</text>
+  <text class="col" x="179" y="79" text-anchor="end">Baseline</text>
+  <text class="col" x="270" y="79" text-anchor="end">Prism v1</text>
+  <text class="col" x="362" y="79" text-anchor="end">Gain</text>
+  <path class="track public" d="M17 100H43"/>
+  <use xlink:href="#public-point" transform="translate(30 100) scale(1.5)"/>
+  <text class="value bold public ink" x="50" y="105">Public</text>
+  <text class="value" x="179" y="105" text-anchor="end">0.156</text>
+  <text class="value bold" x="270" y="105" text-anchor="end">0.536</text>
+  <text class="value bold public ink" x="362" y="105" text-anchor="end">+0.380</text>
+  <path class="track private" d="M17 125H43"/>
+  <use xlink:href="#private-point" transform="translate(30 125) scale(1.5)"/>
+  <text class="value bold private ink" x="50" y="130">Private</text>
+  <text class="value" x="179" y="130" text-anchor="end">0.168</text>
+  <text class="value bold" x="270" y="130" text-anchor="end">0.381</text>
+  <text class="value bold private ink" x="362" y="130" text-anchor="end">+0.213</text>
+  <rect class="focus" x="341.2" y="179" width="8" height="275"/>
+  <path class="axis" d="M45 454H361"/>
+  <text class="tick" x="36" y="459" text-anchor="end">0.1</text>
+  <path class="guide" d="M45 399H361"/>
+  <text class="tick" x="36" y="404" text-anchor="end">0.2</text>
+  <path class="guide" d="M45 344H361"/>
+  <text class="tick" x="36" y="349" text-anchor="end">0.3</text>
+  <path class="guide" d="M45 289H361"/>
+  <text class="tick" x="36" y="294" text-anchor="end">0.4</text>
+  <path class="guide" d="M45 234H361"/>
+  <text class="tick" x="36" y="239" text-anchor="end">0.5</text>
+  <path class="guide" d="M45 179H361"/>
+  <text class="tick" x="36" y="184" text-anchor="end">0.6</text>
+  <path class="axis" d="M45 454v6"/>
+  <text class="tick" x="45" y="479" text-anchor="middle">1</text>
+  <path class="axis" d="M116.1 454v6"/>
+  <text class="tick" x="116.1" y="479" text-anchor="middle">10</text>
+  <path class="axis" d="M195.1 454v6"/>
+  <text class="tick" x="195.1" y="479" text-anchor="middle">20</text>
+  <path class="axis" d="M274.1 454v6"/>
+  <text class="tick" x="274.1" y="479" text-anchor="middle">30</text>
+  <path class="axis" d="M361 454v6"/>
+  <text class="tick" x="361" y="479" text-anchor="middle">41</text>
+  <text class="subtitle" x="203" y="505" text-anchor="middle">Submission order</text>
+  <polyline class="track public" marker-start="url(#public)" marker-mid="url(#public)" marker-end="url(#public)"
+    points="45,423.2 52.9,365.45 60.8,381.4 68.7,370.4 76.6,362.7 84.5,357.2 92.4,363.8 100.3,352.25
+    108.2,363.8 116.1,340.7 124,238.4 131.9,241.15 139.8,340.7 147.7,240.6 155.6,219.7
+    163.5,220.8 171.4,224.65 179.3,216.95 187.2,216.95 195.1,216.95 203,226.85 210.9,256
+    218.8,258.2 226.7,235.1 234.6,235.65 242.5,281.3 250.4,216.4 258.3,216.4 266.2,269.75
+    274.1,270.3 282,217.5 289.9,223 297.8,216.4 305.7,224.1 313.6,214.2 321.5,224.1 329.4,214.2
+    337.3,218.6 345.2,214.2 353.1,215.85 361,215.85"/>
+  <use xlink:href="#public-point" transform="translate(345.2 214.2) scale(1.75)"/>
+  <polyline class="track private" marker-start="url(#private)" marker-mid="url(#private)" marker-end="url(#private)"
+    points="45,416.6 52.9,362.15 60.8,374.25 68.7,366 76.6,359.4 84.5,351.7 92.4,365.45 100.3,346.2
+    108.2,359.95 116.1,330.25 124,313.2 131.9,315.95 139.8,330.25 147.7,313.75 155.6,309.9
+    163.5,308.8 171.4,307.7 179.3,308.8 187.2,308.8 195.1,308.8 203,301.65 210.9,328.05
+    218.8,328.05 226.7,310.45 234.6,310.45 242.5,346.75 250.4,305.5 258.3,305.5 266.2,328.05
+    274.1,328.6 282,304.95 289.9,302.75 297.8,304.95 305.7,300.55 313.6,303.3 321.5,302.75
+    329.4,304.95 337.3,304.95 345.2,299.45 353.1,301.1 361,301.1"/>
+  <use xlink:href="#private-point" transform="translate(345.2 299.45) scale(1.75)"/>
+  <path class="lead" d="M179.3 173V208.95"/>
+  <text class="label" x="179.3" y="166" text-anchor="middle">San531</text>
+  <path class="lead" d="M258.3 173V208.4"/>
+  <text class="label" x="258.3" y="166" text-anchor="middle">San532</text>
+  <path class="lead" d="M345.2 173V206.2"/>
+  <text class="label bold" x="345.2" y="166" text-anchor="middle">Prism v1</text>
+  <text class="label" x="54" y="226.4">V66AG</text>
+  <path class="lead" d="M101 222.4H124V231.4"/>
+  <path class="lead" d="M52 419.9h15"/>
+  <text class="label" x="73" y="424.9">Baseline</text>
+  <path class="lead" d="M329.4 312.95v7H337.3v-7M333.35 319.95V330H288V348"/>
+  <text class="label" x="263" y="366" text-anchor="middle">Ions Plus and Tandem</text>
+  <text class="subtitle" x="263" y="387" text-anchor="middle">Selected · 0.371 private</text>
+</svg>

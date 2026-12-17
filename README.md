@@ -35,10 +35,19 @@ The [implementation notes](research/README.md#what-changed-in-prism) map each st
 
 ## Competition results
 
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/score-history-mobile.svg">
+  <img src="docs/score-history.svg" alt="Public and private MRR@25 across 41 scored submissions in chronological order. From the baseline to Prism v1 at entry 39, public MRR@25 rose from 0.156 to 0.536 (+0.380) and private MRR@25 from 0.168 to 0.381 (+0.213).">
+</picture>
+
+Our 11th scored entry, **V66AG**, made the largest public gain between [consecutive submissions](research/evidence/submissions.csv). Public MRR@25 rose by **0.186** (0.306 to 0.492) and private MRR@25 by **0.031** (0.325 to 0.356).
+
 | Submission | Main experiment | Public MRR@25 | Private MRR@25 |
 | --- | --- | ---: | ---: |
 | Initial baseline | Precursor mass, fragment similarity and neutral losses | 0.156 | 0.168 |
+| V66AG | Forward scoring with GLACIER and an ICEBERG fallback | 0.492 | 0.356 |
 | San531 | Neural reranking of the first choice | 0.531 | 0.364 |
+| San532 | Twelve-model ensemble for ranks 2–25 | 0.532 | 0.370 |
 | Ions | Model voting, related spectra and sodium salt retrieval | 0.536 | 0.374 |
 | Ions Plus | Additional checks on isomers and salts | 0.536 | 0.371 |
 | Tandem | Learned comparison of the top two candidates | 0.528 | 0.371 |
