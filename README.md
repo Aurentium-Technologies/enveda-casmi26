@@ -14,12 +14,24 @@ Our [audit of the San531 baseline](research/evidence/san531-ranks.json) found th
 
 ## How Prism ranks candidates
 
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/prism-pipeline-mobile.svg">
+  <img src="docs/prism-pipeline.svg" alt="Prism retrieves candidate structures from MS/MS spectra, compares isomers with W3, reranks positions 2–25 with 12 models, and checks votes and chemical evidence before writing up to 25 ranked SMILES strings per molecule.">
+</picture>
+
+**Illustrative example.** The three candidates share the formula C₇H₈O. W3 moves anisole (B) ahead of *p*-cresol (A). The ensemble then moves benzyl alcohol (C) into second place. The final checks preserve the order **B, C, A**.
+
+<details>
+<summary>Ranking rules and implementation notes</summary>
+
 1. **Retrieve candidates.** Prism uses precursor mass, reference spectra and structural analogues to build a shortlist. It compares observed fragments with model predictions for candidate structures.
 2. **Compare isomers.** We integrated cosmorin’s W3 method into our Ions Plus pipeline. W3 combines the original rank with up to six model scores. It can promote a distinct structure with the same formula as the leader while preserving strong library matches.
 3. **Refine the ranking.** A twelve-model ensemble reorders positions 2–25. The Ions rule can promote the runner-up if at least eight models favor it and it meets the score and library similarity thresholds. Related spectra help order lower-ranked structures.
 4. **Check close alternatives.** Ions Plus looks for agreement from a second retrieval method before swapping isomers. For sodium salts, it checks the precursor mass and looks for peaks consistent with water loss from the corresponding free acid.
 
 The [implementation notes](research/README.md#what-changed-in-prism) map each stage to its notebook cells and document the thresholds.
+
+</details>
 
 ## Competition results
 

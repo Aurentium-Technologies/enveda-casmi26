@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="384" height="626" viewBox="0 0 384 626" role="img" aria-labelledby="title desc">
+  <title id="title">Prism from MS/MS spectra to ranked predictions</title>
+  <desc id="desc">An illustrative example with three C7H8O isomers. Retrieval produces A, B, C.
+    W3 promotes B. The ensemble keeps B first and moves C ahead of A. The final checks leave B, C, A
+    as the first three SMILES predictions.</desc>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #152e43 }
+    .paper { fill: #fff; stroke: #cfdee5 }
+    .band { fill: #eef7f7 }
+    .guide { stroke: #d5e2e8; fill: none }
+    .wire { fill: none; stroke: #8099ab; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round }
+    .heading { font-size: 17px; font-weight: 700; letter-spacing: -.3px }
+    .copy { font-size: 14.5px; fill: #425d70 }
+    .kicker { font-weight: bold; font-size: 11px; fill: #096c69; letter-spacing: 1.05px }
+    .rank { font-size: 12px; font-weight: 600; fill: #435f73; text-anchor: middle }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 14px }
+    .peaks { fill: none; stroke: #10827f; stroke-width: 2 }
+    .mol { fill: none; stroke: #203d51; stroke-width: 1.4; stroke-linejoin: round }
+    .atom { font-size: 12px; font-weight: 600; text-anchor: middle }
+    .a { color: #b45312 }
+    .b { color: #087973 }
+    .c { color: #5753bc }
+    .route { fill: none; stroke: currentColor; stroke-width: 3.6; stroke-linecap: round }
+    .gap { fill: none; stroke: #fff; stroke-width: 9 }
+    .node { fill: currentColor; stroke: #fff; stroke-width: 2.5 }
+    .key { font-size: 14px; font-weight: bold; fill: #fff; text-anchor: middle }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #edf5fa }
+      .paper { fill: #101c28; stroke: #354b5e }
+      .band { fill: #112d36 }
+      .guide { stroke: #314659 }
+      .wire { stroke: #88a7ba }
+      .copy, .rank { fill: #c0d2df }
+      .kicker { fill: #76d8cd }
+      .peaks { stroke: #5bcfc4 }
+      .mol { stroke: #d5e7f1 }
+      .a { color: #ffb371 }
+      .b { color: #5ddacf }
+      .c { color: #b6adff }
+      .gap, .node { stroke: #101c28 }
+      .key { fill: #101c28 }
+    }
+  </style>
+  <defs>
+    <g id="ring" class="mol">
+      <path d="M0 -13 11.3 -6.5V6.5L0 13 -11.3 6.5V-6.5ZM0 -13V-21"/>
+      <path d="M8.3 -4.8V4.8 M-8.3 -4.8 0 -9.6 M-8.3 4.8 0 9.6"/>
+    </g>
+    <g id="A" class="a"><circle class="node" r="15"/><text class="key" y="5">A</text></g>
+    <g id="B" class="b"><circle class="node" r="15"/><text class="key" y="5">B</text></g>
+    <g id="C" class="c"><circle class="node" r="15"/><text class="key" y="5">C</text></g>
+  </defs>
+  <rect class="paper" x="1" y="1" width="382" height="624" rx="13"/>
+  <path class="band" d="M2 83V14Q2 2 14 2H370Q382 2 382 14V83Z
+    M2 512H382V612Q382 624 370 624H14Q2 624 2 612Z"/>
+  <path class="guide" d="M2 83H382M2 512H382M16 226H164M16 319H164M16 410H164"/>
+  <text class="kicker" x="16" y="26">ILLUSTRATIVE INPUT</text>
+  <text class="heading" x="16" y="49">MS/MS spectra</text>
+  <text class="copy" x="16" y="69">Precursor m/z and peaks</text>
+  <path class="wire" d="M189 16V60H367M278 66V84M214 84V74H342V84
+    M210 80 214 84 218 80M274 80 278 84 282 80M338 80 342 84 346 80"/>
+  <path class="peaks" d="M194 59V55 M202 59V49 M205 59V57 M210 59V41 M214 59V53 M222 59V56
+    M227 59V34 M230 59V56 M238 59V51 M241 59V57 M252 59V46 M256 59V53 M260 59V56
+    M267 59V36 M271 59V54 M279 59V26 M282 59V53 M287 59V55 M299 59V47 M306 59V52
+    M311 59V56 M318 59V16 M320.5 59V46 M323 59V55 M332 59V53 M341 59V38 M344 59V57 M358 59V46"/>
+  <text class="rank" x="361" y="75" font-style="italic">m/z</text>
+
+  <g transform="translate(16 0)">
+    <text class="kicker" y="131">01</text>
+    <text class="heading" x="23" y="131">Retrieval</text>
+    <text class="copy" y="153">Match reference</text>
+    <text class="copy" y="172">spectra and generate</text>
+    <text class="copy" y="191">analogues.</text>
+    <text class="kicker" y="252">02</text>
+    <text class="heading" x="23" y="252">W3 comparison</text>
+    <text class="copy" y="274">Compare isomers</text>
+    <text class="copy" y="293">with up to six scorers.</text>
+    <text class="kicker" y="345">03</text>
+    <text class="heading" x="23" y="345">Ensemble</text>
+    <text class="copy" y="367">Use 12 models to</text>
+    <text class="copy" y="386">reorder ranks 2–25.</text>
+    <text class="kicker" y="436">04</text>
+    <text class="heading" x="23" y="436">Ions + Ions Plus</text>
+    <text class="copy" y="458">Check model votes,</text>
+    <text class="copy" y="477">related spectra and</text>
+    <text class="copy" y="496">salt evidence.</text>
+  </g>
+  <g class="rank">
+    <text x="214" y="104">Rank 1</text>
+    <text x="278" y="104">Rank 2</text>
+    <text x="342" y="104">Rank 3</text>
+  </g>
+  <g class="atom">
+    <text x="214" y="124">OH</text><text x="214" y="183">CH₃</text>
+    <text x="278" y="124">OCH₃</text><text x="342" y="124">CH₂OH</text>
+  </g>
+  <path class="mol" d="M214 162V171"/>
+  <use xlink:href="#ring" x="214" y="149"/>
+  <use xlink:href="#ring" x="278" y="149"/>
+  <use xlink:href="#ring" x="342" y="149"/>
+  <path class="guide" stroke-dasharray="4 6" d="M214 206V507M278 206V507M342 206V507"/>
+  <path class="route a" d="M214 206C214 237 278 239 278 270C278 309 342 322 342 360V496"/>
+  <path class="gap" d="M278 206C278 237 214 239 214 270M342 270C342 309 278 322 278 360"/>
+  <path class="route b" d="M278 206C278 237 214 239 214 270V496"/>
+  <path class="route c" d="M342 206V270C342 309 278 322 278 360V496"/>
+  <path class="route b" d="M209 491 214 497 219 491"/>
+  <path class="route c" d="M273 491 278 497 283 491"/>
+  <path class="route a" d="M337 491 342 497 347 491"/>
+  <use xlink:href="#A" x="214" y="206"/><use xlink:href="#B" x="278" y="206"/><use xlink:href="#C" x="342" y="206"/>
+  <use xlink:href="#B" x="214" y="270"/><use xlink:href="#A" x="278" y="270"/><use xlink:href="#C" x="342" y="270"/>
+  <use xlink:href="#B" x="214" y="360"/><use xlink:href="#C" x="278" y="360"/><use xlink:href="#A" x="342" y="360"/>
+  <use xlink:href="#B" x="214" y="454"/><use xlink:href="#C" x="278" y="454"/><use xlink:href="#A" x="342" y="454"/>
+
+  <text class="kicker" x="16" y="535">SUBMISSION.CSV</text>
+  <text class="heading" x="16" y="559">Predictions</text>
+  <text class="copy" x="16" y="582">Up to 25 SMILES</text>
+  <text class="copy" x="16" y="601">strings per molecule</text>
+  <g class="rank">
+    <text x="194" y="548">1 · B</text>
+    <text x="194" y="573">2 · C</text>
+    <text x="194" y="598">3 · A</text>
+  </g>
+  <g class="mono">
+    <text x="222" y="548">COc1ccccc1</text>
+    <text x="222" y="573">OCc1ccccc1</text>
+    <text x="222" y="598">Cc1ccc(O)cc1</text>
+  </g>
+</svg>
