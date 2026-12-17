@@ -1,0 +1,41 @@
+{
+  "enveda": {
+    "panel": "identity-holdout",
+    "molecules": 250,
+    "spectra": 1184,
+    "query_content_sha256": "b121d71a8295c2694e70562ea8d0922742a4a8fc43210c74318ea34d0c2a4c64",
+    "label_identity_sha256": "2db43badcb5b0d361e56193a11df5e7a815de2afae01717f3d594409c6db761c",
+    "removed_spectral_references": {
+      "train": 57273,
+      "massbank": 8569,
+      "gnps": 136,
+      "eligible_delta_rows": 60
+    }
+  },
+  "massbank": {
+    "panel": "massbank-independent",
+    "molecules": 58,
+    "spectra": 787,
+    "query_content_sha256": "5a1c85f4ec35f62f5be267bf472af85419c32fee2a22cc037c0d7e1402ba0ff0",
+    "label_identity_sha256": "8ee08d0a010201268970b33cf3907b7d347ce37be682714fd8140fa3cb613801",
+    "removed_spectral_references": {
+      "train": 0,
+      "massbank": 800,
+      "gnps": 9,
+      "eligible_delta_rows": 0
+    }
+  },
+  "mixed": {
+    "panel": "external-validation",
+    "molecules": 61,
+    "spectra": 76,
+    "query_content_sha256": "86617d419dc1953375d328c3564b93ba9d2825c0315750c0901f5e4daea247fa",
+    "label_identity_sha256": "a42f17aeeb15ed0512fd970910d34a52d3bcf1f40c366ae26b2f77e664e90d73",
+    "removed_spectral_references": {
+      "train": 0,
+      "massbank": 55,
+      "gnps": 13,
+      "eligible_delta_rows": 0
+    }
+  }
+}

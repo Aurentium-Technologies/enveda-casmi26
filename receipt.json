@@ -1,0 +1,24 @@
+{
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "ref": 59890305,
+  "kernel": "aurentium/casmi26-prism-dec14",
+  "version": 1,
+  "description": "Prism final-four: W3 multi-scorer isomer comparison on 0.536",
+  "output": "submission.csv",
+  "submitted_at_utc": "2026-12-14T22:53:58.547000Z",
+  "source_sha256": "426822ea27f5fc9068bf4a67827d0f58e8de7d11832430270edcd0c93ef97887",
+  "preview_sha256": "81c40b4f674b319dd947c30565658a1439f163c1afcad7926fdc0e389b05e0d2",
+  "baseline_ref": 59835693,
+  "status": "COMPLETE",
+  "public_mrr": 0.536,
+  "private_mrr": 0.381,
+  "checked_utc": "2026-12-17T05:13:35Z",
+  "selected_refs": [
+    59835693,
+    59871661
+  ],
+  "submissions": 42,
+  "scored": 41,
+  "metadata_sha256": "bc41768d10f970cd0f958a6344d6d5cba331c0b493bf2ce865c2ee4df681960b",
+  "kaggle_download_sha256": "6b001421e8b8812f4eaf5f9f643fb484cf47b8bfd39bcbc07d698f765bbde7b3"
+}

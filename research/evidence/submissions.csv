@@ -1,0 +1,43 @@
+ref,submitted_utc,description,status,public_mrr,private_mrr
+59890354,2026-12-14T22:56:17.747000Z,Cascade final-four: ranks 2-10 GLACIER + engine2 + pre-fusion fusion on 0.536,COMPLETE,0.533,0.378
+59890352,2026-12-14T22:56:12.903000Z,Cascade v1 | Ions Plus with GLACIER and dual retrieval reranking within formulas at ranks 2-10,COMPLETE,0.533,0.378
+59890305,2026-12-14T22:53:58.547000Z,Prism final-four: W3 multi-scorer isomer comparison on 0.536,COMPLETE,0.536,0.381
+59871661,2026-12-14T14:18:11.843000Z,Tandem final-four: rank-1 same-formula logistic + distractor ensemble on 0.536,COMPLETE,0.528,0.371
+59835693,2026-12-14T00:14:21.333000Z,Ions Plus v1 | Ions 0.536 with guarded isomer and sodium salt reranking,COMPLETE,0.536,0.371
+59798509,2026-12-13T08:42:30.397000Z,"Accord Plus v1 | lock documented ranks, corroborate isomer promotions and sodium salt series",COMPLETE,0.518,0.375
+59792522,2026-12-13T06:27:11.840000Z,San532 ions v1 | 8-of-12 same-formula challenges + spectral families + sodium salt retrieval,COMPLETE,0.536,0.374
+59792511,2026-12-13T06:26:51.630000Z,San532 accord v1 | early spectral rank with botanical evidence + guarded families and salts,COMPLETE,0.518,0.379
+59776802,2026-12-12T23:29:14.933000Z,San532 family v1 | guarded 10-of-12 rank two + spectral families below first,COMPLETE,0.532,0.371
+59776793,2026-12-12T23:29:00.910000Z,San532 atlas v1 | natural products article and patent support + family and salt evidence,COMPLETE,0.520,0.375
+59746674,2026-12-12T10:08:01.963000Z,"San532 wlog040 v1 | increase 12-model weight from 0.31 to 0.40 at ranks 2-25, keep first",COMPLETE,0.530,0.371
+59697690,2026-12-11T10:13:39.600000Z,E1 last on 0.541 lineage: calibration before E1 multispectrum adjudication,COMPLETE,0.434,0.328
+59697511,2026-12-11T10:08:38.790000Z,E1 last: 0.531 base + same-formula calibration then E1 multispectrum adjudication,COMPLETE,0.435,0.329
+59679943,2026-12-11T02:00:42.517000Z,0.532 public recipe fork: 0.531 neural rank-1 swap + Iter17 12-arch rank 2-25 KEEP1 fusion,COMPLETE,0.532,0.370
+59678512,2026-12-11T01:14:11.900000Z,"Twelve-model rank 2-25 fusion with the 0.531 first guess retained, matched public reproduction v1",COMPLETE,0.532,0.370
+59631182,2026-12-10T02:34:29.323000Z,"0.535 neutral-loss-RRF stack + E1 multispectrum adjudication (ported scorer/caches, fail-closed)",COMPLETE,0.414,0.295
+59631175,2026-12-10T02:34:23.950000Z,"public 0.541 fork + fixed-weight same-formula calibration (fail-closed, after E1)",COMPLETE,0.497,0.361
+59628500,2026-12-10T01:24:16.227000Z,combined: 0.531 neural swap + E1 multispectrum adjudication + fixed-weight same-formula calibration (fail-closed),COMPLETE,0.498,0.361
+59626787,2026-12-10T00:27:43.790000Z,public 0.541 fork: e160+analog12 + E1 multispectrum adjudication,COMPLETE,0.456,0.329
+59626782,2026-12-10T00:27:39.133000Z,merged 0.531 neural rank-1 swap + E1 multispectrum adjudication (E1 = +0.014 on the 0.527 base),COMPLETE,0.460,0.329
+59622761,2026-12-09T22:52:15.973000Z,"0.531 base + native same-formula calibration (cross-panel fold +0.025 MRR, 12 fixed/2 broken; lib<0.825 guard, 0.25 logit margin)",COMPLETE,0.513,0.377
+59599274,2026-12-09T11:44:10.637000Z,"Matched experimental analogues confirm top-two isomer swaps on the 0.531 base, v1",COMPLETE,0.531,0.364
+59533823,2026-12-08T07:43:49.243000Z,"san531-cap20 v1, four-model same-formula rank-one consensus with a cap of 20",COMPLETE,0.531,0.364
+59513842,2026-12-07T23:15:04.983000Z,san531 neural rank-1 swap (fork of sanpier 0.531; rank1-changing hedge),COMPLETE,0.531,0.364
+59512139,2026-12-07T22:19:01.320000Z,e160 + N1C_DL1_LAM 0.60 (panel-validated analog evidence; rank1 locked),COMPLETE,0.517,0.366
+59481880,2026-12-07T07:39:21.360000Z,0.524 STRAT rerank (decorrelated second final candidate),COMPLETE,0.524,0.364
+59444462,2026-12-06T14:00:12.157000Z,"0.526 STRAT KEEP1 6P H1N1 (jnliang e160, public recipe, byte-identical)",COMPLETE,0.526,0.362
+59439001,2026-12-06T11:38:27.283000Z,V66AG 0.492 plus adaptive candidate ensemble,COMPLETE,0.488,0.355
+59296569,2026-12-03T09:46:57.850000Z,Adaptive PubChem retrieval with formula-conditioned negative-ion candidate expansion,COMPLETE,0.306,0.325
+59295841,2026-12-03T09:23:44.700000Z,V66AG public analog retrieval with CPU-bounded forward scoring and virtual candidates,COMPLETE,0.487,0.351
+59294386,2026-12-03T08:42:50.793000Z,Exact V2 control for V66AG bounded-forward,COMPLETE,,
+59294326,2026-12-03T08:40:58.590000Z,V66AG bounded-forward: GLACIER-first with bounded ICEBERG fallback,COMPLETE,0.492,0.356
+59247530,2026-12-02T09:30:12.630000Z,Adaptive ranking across PubChemLite and full PubChem with MIST and GLACIER,COMPLETE,0.306,0.325
+59245215,2026-12-02T08:36:41.900000Z,Full PubChem learned retrieval with official MIST and GLACIER ranking,COMPLETE,0.264,0.271
+59245171,2026-12-02T08:35:32.923000Z,PubChemLite learned retrieval with official MIST and GLACIER ranking,COMPLETE,0.285,0.296
+59228464,2026-12-02T00:08:21.013000Z,PubChemLite candidate retrieval and scaffold-trained reranker,COMPLETE,0.264,0.261
+59227342,2026-12-02T00:00:23.693000Z,Element-aware retrieval with natural-product documentation and GLACIER forward spectra,COMPLETE,0.276,0.286
+59226523,2026-12-01T23:27:51.480000Z,Structure retrieval with spectrum-predicted element counts,COMPLETE,0.266,0.272
+59226213,2026-12-01T23:15:01.733000Z,"Five FPNet folds, formula evidence and independent spectrum reranking",COMPLETE,0.252,0.260
+59225470,2026-12-01T22:39:39.473000Z,FPNet with PubChem and PubChemLite candidate expansion,COMPLETE,0.232,0.245
+59225034,2026-12-01T22:18:26.310000Z,FPNet and COCONUT retrieval with expanded MS/MS reference libraries,COMPLETE,0.261,0.267
+59223691,2026-12-01T21:16:51.380000Z,"Initial baseline using precursor mass, fragment cosine, and neutral-loss matching",COMPLETE,0.156,0.168

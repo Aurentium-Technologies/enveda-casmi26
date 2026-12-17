@@ -1,0 +1,30 @@
+{
+  "parent": "22a94d254d39a61750bd64cf967362592005b40fa2843703bc51a499c9370a55",
+  "parent_ref": 59835693,
+  "parent_public": 0.536,
+  "name": "prism",
+  "reference": "8d64271bffa61445efae2d496306762ad8a33dc6fa6be4e6a9fd291f9e95eba2",
+  "synthetic": {
+    "live": true,
+    "rows": 8,
+    "events": {
+      "promoted": 2,
+      "from_2": 2,
+      "protected": 2
+    },
+    "channels": [
+      6,
+      6,
+      7,
+      7,
+      7,
+      7
+    ],
+    "mode": "GLACIER W3"
+  },
+  "kernel": "aurentium/casmi26-prism-dec14",
+  "notebook": "426822ea27f5fc9068bf4a67827d0f58e8de7d11832430270edcd0c93ef97887",
+  "bytes": 970751,
+  "metadata": "bc41768d10f970cd0f958a6344d6d5cba331c0b493bf2ce865c2ee4df681960b",
+  "code_cells": 44
+}

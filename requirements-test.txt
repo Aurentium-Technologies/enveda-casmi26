@@ -1,0 +1,6 @@
+# Versions used with Python 3.12 for offline checks and the local scorer.
+numba==0.68.1
+numpy==2.4.6
+pyarrow==26.0.1
+rdkit==2026.3.3
+scipy==1.18.1

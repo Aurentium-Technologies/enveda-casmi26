@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+data/
+outputs/
+.ipynb_checkpoints/
+.env
+.env.*
+kaggle.json
+*.zip
+*.parquet
+*.npz
+*.pt
+*.ckpt
+submission.csv
